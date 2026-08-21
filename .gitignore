@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# 仮想環境
+venv/
+.venv/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# ログ・一時ファイル
+*.log
